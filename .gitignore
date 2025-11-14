@@ -13,6 +13,7 @@ build/
 venv/
 env/
 .venv/
+ai_model/venv/
 pyvenv.cfg
 
 # Jupyter
