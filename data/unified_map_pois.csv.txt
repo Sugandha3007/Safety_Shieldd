@@ -1,6 +1,0 @@
-poi_id,name,type,city,latitude,longitude,risk_score
-POI000001,Police Station Connaught,police,New Delhi,28.6315,77.2167,0.12
-POI000002,Metro Station Rajiv Chowk,metro_station,New Delhi,28.6310,77.2165,0.10
-POI000003,AIIMS Hospital,hospital,New Delhi,28.5676,77.2100,0.18
-POI000004,Central Market,marketplace,Mumbai,19.0760,72.8780,0.30
-POI000005,CCTV Camera CP,cctv_camera,New Delhi,28.6316,77.2170,0.08
