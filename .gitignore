@@ -45,3 +45,8 @@ docker-compose.override.yml
 # Environment files
 .env
 .env.*
+
+# Ignore virtual environments
+venv/
+ai_model/venv/.venv/
+
