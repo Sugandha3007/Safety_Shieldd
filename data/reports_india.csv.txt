@@ -1,0 +1,4 @@
+report_id,city,timestamp,latitude,longitude,category,message,severity,verified
+R000001,New Delhi,2025-11-11T20:15:00Z,28.6315,77.2167,harassment,"Man following me near market",3,0
+R000002,Mumbai,2025-11-10T18:05:00Z,19.0760,72.8780,robbery,"Attempted snatch near ATM",5,1
+R000003,New Delhi,2025-11-09T22:00:00Z,28.5676,77.2100,suspicious_activity,"Suspicious vehicle parked",2,0

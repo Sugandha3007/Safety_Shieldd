@@ -1,0 +1,6 @@
+event_id,device_id,timestamp,city,latitude,longitude,nearest_poi_id,proximity_to_poi_m,audio_kind,stress_indicator,incident_likelihood,incident_label
+E000001,dev_00001,2025-11-12T16:00:00Z,New Delhi,28.6314,77.2166,POI000002,8,normal,0.12,0.05,0
+E000002,dev_00002,2025-11-12T16:00:05Z,New Delhi,28.6317,77.2169,POI000001,6,shouting,0.78,0.70,1
+E000003,dev_00003,2025-11-12T16:00:12Z,Mumbai,19.0761,72.8781,POI000004,12,silence,0.10,0.06,0
+E000004,dev_00004,2025-11-12T16:00:30Z,New Delhi,28.5675,77.2101,POI000003,20,crying,0.65,0.66,1
+
