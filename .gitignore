@@ -1,0 +1,47 @@
+# ===== PYTHON =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv/
+pyvenv.cfg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ===== DO NOT IGNORE MODELS OR DATA =====
+# (You want to upload *.pt, *.csv, data/)
+# So nothing is ignored here.
+
+# ===== NODE =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+.vscode/
+
+# Frontend build / output
+build/
+dist/
+.vite/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Docker extras
+docker-compose.override.yml
+
+# Environment files
+.env
+.env.*
